@@ -5,7 +5,7 @@ speakers:
  - Cristina González Córdova
 time_start: 2026-10-31T16:55:00-06:00
 time_end: 2026-10-31T17:00:00-06:00
-video: 
+video: https://youtu.be/2NWPUY9amN0
 slides: octubre-2026/i-didnt-leave-tech-i-changed-where-i-build.pdf
 ---
 

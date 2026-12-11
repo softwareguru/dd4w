@@ -5,7 +5,7 @@ speakers:
  - Santa Tejeda
 time_start: 2026-10-31T13:40:00-06:00
 time_end: 2026-10-31T14:05:00-06:00
-video: 
+video: https://youtu.be/QvdLdsn_MjA
 slides: octubre-2026/mirada-a-3-chatbots-educativos-como-impulsores-del-razonamiento-humano.pdf
 ---
 

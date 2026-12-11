@@ -5,7 +5,7 @@ speakers:
  - Leslie Helena García López
 time_start: 2026-10-31T14:05:00-06:00
 time_end: 2026-10-31T14:25:00-06:00
-video: 
+video: https://youtu.be/a7E4vqJALg8
 slides: octubre-2026/hackear-tu-mente-tu-proposito-como-el-codigo-mas-poderoso.pdf
 ---
 
