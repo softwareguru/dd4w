@@ -20,7 +20,7 @@ menu:
     identifier: "vacantes"
 
   - name: "Sesiones anteriores"
-    url: "/sessions/"
+    url: "/sesiones/"
     identifier: "sesiones"
 
 buttons:
