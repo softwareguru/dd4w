@@ -5,7 +5,7 @@ speakers:
  - Antonieta Carrasco
 time_start: 2026-10-31T16:00:00-06:00
 time_end: 2026-10-31T16:25:00-06:00
-video: 
+video: https://youtu.be/BuO_XOPaLQI
 slides: octubre-2026/cuando-diseno-y-desarrollo-hablan-el-mismo-idioma.pdf
 ---
 

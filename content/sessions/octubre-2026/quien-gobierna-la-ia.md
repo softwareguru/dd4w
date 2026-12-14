@@ -5,7 +5,7 @@ speakers:
  - Marian Aranda
 time_start: 2026-10-31T09:15:00-06:00
 time_end: 2026-10-31T09:40:00-06:00
-video: 
+video: https://youtu.be/TOJEDy6Lsxs
 slides: octubre-2026/quien-gobierna-la-ia.pdf
 ---
 

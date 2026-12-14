@@ -5,7 +5,7 @@ speakers:
  - Laura Figueroa
 time_start: 2026-10-31T10:30:00-06:00
 time_end: 2026-10-31T10:40:00-06:00
-video: 
+video: https://youtu.be/iENHQwBZshY
 slides: octubre-2026/hasta-aqui-llegas-el-techo-del-sector-tech-mexicano.pdf
 ---
 

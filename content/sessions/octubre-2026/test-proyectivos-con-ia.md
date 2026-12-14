@@ -5,7 +5,7 @@ speakers:
  - Dra Maria Del Consuelo Jimenez Fernandez
 time_start: 2026-10-31T10:05:00-06:00
 time_end: 2026-10-31T10:30:00-06:00
-video:
+video: https://youtu.be/-vrWAjNWsdU
 slides: octubre-2026/test-proyectivos-con-ia.pdf
 ---
 

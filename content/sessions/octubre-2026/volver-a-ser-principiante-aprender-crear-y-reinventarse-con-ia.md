@@ -5,7 +5,7 @@ speakers:
  - Ruth Rodríguez Gallegos
 time_start: 2026-10-31T16:50:00-06:00
 time_end: 2026-10-31T16:55:00-06:00
-video: 
+video: https://youtu.be/TvWzudtM7WE
 slides: octubre-2026/volver-a-ser-principiante-aprender-crear-y-reinventarse-con-ia.pdf
 ---
 

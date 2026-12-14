@@ -5,7 +5,7 @@ speakers:
  - Reyna Mendez
 time_start: 2026-10-31T16:25:00-06:00
 time_end: 2026-10-31T16:50:00-06:00
-video: 
+video: https://youtu.be/gFnFOP1MX1g
 slides: octubre-2026/la-ia-no-me-dio-respuestas.pdf
 ---
 

@@ -19,8 +19,8 @@ menu:
     url: "/vacantes/"
     identifier: "vacantes"
 
-  - name: "Sesiones confirmadas"
-    url: "/sessions/octubre-2026"
+  - name: "Sesiones anteriores"
+    url: "/sessions/"
     identifier: "sesiones"
 
 buttons:

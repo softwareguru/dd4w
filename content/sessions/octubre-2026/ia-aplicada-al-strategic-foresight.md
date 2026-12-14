@@ -5,7 +5,7 @@ speakers:
  - Rocio Vane Farias
 time_start: 2026-10-31T09:40:00-06:00
 time_end: 2026-10-31T10:05:00-06:00
-video:
+video: https://youtu.be/9yOl3Sw2GEE
 slides: octubre-2026/ia-aplicada-al-strategic-foresight.pdf
 ---
 

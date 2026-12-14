@@ -5,7 +5,7 @@ speakers:
  - Alicia Pravia
 time_start: 2026-10-31T12:50:00-06:00
 time_end: 2026-10-31T13:15:00-06:00
-video: 
+video: https://youtu.be/yQjEeVR5TuU
 slides: octubre-2026/mas-alla-del-bug.pdf
 ---
 
